@@ -1,1 +1,1 @@
-The zip file in the repo contains an exe of the demo we used at Ehacks. Gamemaker 2 is not required to run it.
+The zip file in the repo contains an exe for the demo we used at Ehacks. Gamemaker 2 is not required to run it.
